@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: advent-gift
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn advent_gift.wsgi:application

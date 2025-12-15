@@ -1,0 +1,94 @@
+body {
+.container {
+margin-top: 40px;
+padding: 0 16px;
+}
+
+
+h1 {
+font-size: 28px;
+}
+
+
+.gift {
+width: 140px;
+height: 140px;
+margin: 30px auto;
+position: relative;
+cursor: pointer;
+}
+
+
+.box {
+width: 140px;
+height: 95px;
+background: crimson;
+position: absolute;
+bottom: 0;
+border-radius: 0 0 12px 12px;
+}
+
+
+.lid {
+width: 140px;
+height: 45px;
+background: darkred;
+position: absolute;
+top: 0;
+border-radius: 12px 12px 0 0;
+transition: transform 1s ease;
+}
+
+
+.gift.open .lid {
+transform: translateY(-55px) rotate(-10deg);
+}
+
+
+button {
+padding: 14px 24px;
+font-size: 18px;
+border: none;
+border-radius: 12px;
+cursor: pointer;
+width: 100%;
+max-width: 320px;
+}
+
+
+.message {
+margin-top: 24px;
+font-size: 18px;
+display: none;
+}
+
+
+/* 📱 Mobile адаптація */
+@media (max-width: 480px) {
+h1 {
+font-size: 22px;
+}
+
+
+.gift {
+width: 120px;
+height: 120px;
+}
+
+
+.box {
+width: 120px;
+height: 80px;
+}
+
+
+.lid {
+width: 120px;
+height: 40px;
+}
+
+
+.message {
+font-size: 16px;
+}
+}
