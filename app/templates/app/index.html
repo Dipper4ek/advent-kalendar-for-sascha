@@ -2,31 +2,27 @@
 <html lang="uk">
 <head>
 <meta charset="UTF-8">
-<title>Адвент-сюрприз 🎄</title>
+<title>Саша Пісюн малий</title>
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
 
 
 <div class="container">
-<h1>🎄 Адвент-сюрприз 🎄</h1>
+<h1>Advent Kalendar</h1>
 
 
-<div class="gift" id="gift">
-<div class="lid"></div>
-<div class="box"></div>
+<div class="quiz" id="quiz">
+<h2 id="question">Are you ready for the quiz? 😏</h2>
+
+
+<div class="buttons">
+<button onclick="answer(true)">True ✅</button>
+<button onclick="answer(false)">False ❌</button>
 </div>
 
 
-<button onclick="openGift()">Відкрити подарунок 🎁</button>
-
-
-<div class="message" id="message">
-💖 Сюрприз!
-<br><br>
-Дякую, що ти є ❤️
-<br>
-Цей сайт зроблений спеціально для тебе.
+<div class="message" id="message"></div>
 </div>
 </div>
 

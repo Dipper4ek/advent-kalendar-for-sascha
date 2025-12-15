@@ -1,4 +1,13 @@
 body {
+background: #8A1A0F;
+color: black;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0;
+padding: 0;
+}
+
+
 .container {
 margin-top: 40px;
 padding: 0 16px;
@@ -56,39 +65,4 @@ max-width: 320px;
 }
 
 
-.message {
-margin-top: 24px;
-font-size: 18px;
-display: none;
-}
-
-
-/* 📱 Mobile адаптація */
-@media (max-width: 480px) {
-h1 {
-font-size: 22px;
-}
-
-
-.gift {
-width: 120px;
-height: 120px;
-}
-
-
-.box {
-width: 120px;
-height: 80px;
-}
-
-
-.lid {
-width: 120px;
-height: 40px;
-}
-
-
-.message {
-font-size: 16px;
-}
 }
