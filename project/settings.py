@@ -117,5 +117,11 @@ USE_TZ = True
 STATIC_URL = 'static/'
 ALLOWED_HOSTS = ['*']
 STATIC_ROOT = BASE_DIR / 'staticfiles'
+# Додай, якщо ще нема
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
-STATICFILES_DIRS = [BASE_DIR / 'static']
+# Додатково для production
+STATICFILES_DIRS = [
+    BASE_DIR / 'static',
+]
